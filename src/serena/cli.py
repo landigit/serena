@@ -1214,6 +1214,8 @@ class ToolCommands(AutoRegisteringGroup):
         from serena.agent import SerenaAgent
         from serena.mcp import SerenaMCPFactory
 
+import utils.transport
+import utils.session
         # Load the context
         serena_context = None
         if context:

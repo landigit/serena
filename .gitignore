@@ -36,7 +36,6 @@ $RECYCLE.BIN/
 
 # IDE/Text Editors
 # VS Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -170,7 +169,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -217,7 +215,6 @@ pylint.html
 *.tmp
 tmp/
 
-.vscode/
 
 # Claude settings
 /.claude
@@ -281,3 +278,5 @@ vue-implementation/
 news/news.json
 test/resources/repos/vbnet/test_repo/obj/
 test/resources/repos/vbnet/test_repo/bin/
+config.bat
+node_modules
